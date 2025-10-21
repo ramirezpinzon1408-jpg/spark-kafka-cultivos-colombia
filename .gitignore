@@ -1,0 +1,13 @@
+# Archivos temporales
+*.log
+*.tmp
+*.out
+*.csv
+*.json
+*.parquet
+__pycache__/
+*.pyc
+
+# Carpetas de salida
+output/
+tmp/
